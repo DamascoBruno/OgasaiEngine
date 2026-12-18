@@ -1,7 +1,16 @@
-# Ignorar ambiente virtual do Python
+# Ignorar ambiente virtual e cache do Python
 Backend/venv/
+venv/
+.venv/
+__pycache__/
 Backend/__pycache__/
 *.pyc
+*.pyo
+
+# Ignorar bancos de dados locais
+*.db
+*.sqlite
+*.sqlite3
 
 # Ignorar arquivos do sistema operacional
 .DS_Store
